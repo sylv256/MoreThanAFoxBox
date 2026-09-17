@@ -38,7 +38,7 @@ public class GuiPlushieRenderer extends PictureInPictureRenderer<GuiPlushieRende
 		gameRenderer.lighting().setupFor(Lighting.Entry.ENTITY_IN_UI);
 
 		poseStack.translate(-0.525F, 0.0, 0.0);
-		poseStack.mulPose(Axis.XP.rotationDegrees(25.0F));
+		poseStack.rotate(Axis.XP.rotationDegrees(25.0F));
 		poseStack.rotateAround(Axis.YP.rotation(renderState.yRot()), 0.5F, 0.0F, -0.5F);
 		poseStack.scale(1.0F, -1.0F, -1.0F);
 

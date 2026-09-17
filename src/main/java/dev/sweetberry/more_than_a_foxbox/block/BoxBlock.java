@@ -50,7 +50,6 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 import org.jspecify.annotations.NonNull;
 
 public class BoxBlock extends PlushieHoldingBlock {
-	public static final MapCodec<BoxBlock> CODEC = simpleCodec(BoxBlock::new);
 	public static final float Z_DEFENSE = 0.005f;
 	public static final VoxelShape SHAPE = Block.column(10.0f, 0.0f, 8.0f);
 
@@ -101,11 +100,6 @@ public class BoxBlock extends PlushieHoldingBlock {
 		// Fix z-fighting
 		rotationTransform.translate(0.0f, Z_DEFENSE, 0.0f);
 		return rotationTransform;
-	}
-
-	@Override
-	protected @NotNull MapCodec<? extends BaseEntityBlock> codec() {
-		return CODEC;
 	}
 
 	@Override

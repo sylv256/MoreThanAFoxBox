@@ -24,6 +24,7 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.tags.ItemTags;
+import net.minecraft.util.Prediction;
 import net.minecraft.world.inventory.*;
 import org.jetbrains.annotations.NotNull;
 
@@ -231,7 +232,7 @@ public class SewingTableMenu extends AbstractContainerMenu {
 
 		slot.onTake(player, slotStack);
 		if (index == RESULT_SLOT)
-			player.drop(slotStack, false);
+			player.drop(slotStack, false, Prediction.PREDICTED);
 
 		broadcastChanges();
 
@@ -291,7 +292,7 @@ public class SewingTableMenu extends AbstractContainerMenu {
 					if (count == 1) {
 						slot.set(item.getCraftingRemainder().create());
 					} else {
-						player.getInventory().placeItemBackInInventory(item.getCraftingRemainder().create());
+						player.getInventory().placeItemBackInInventory(item.getCraftingRemainder().create(), Prediction.PREDICTED);
 					}
 				} else
 					slot.remove(1);

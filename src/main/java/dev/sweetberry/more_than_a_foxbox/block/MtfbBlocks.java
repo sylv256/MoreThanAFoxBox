@@ -44,7 +44,7 @@ public final class MtfbBlocks {
 				.sound(SoundType.BAMBOO_WOOD)
 				.mapColor(MapColor.WOOD)
 				.noOcclusion()
-				.pushReaction(PushReaction.DESTROY)
+				.pushReaction(PushReaction.POPPED)
 		))
 	);
 	
@@ -56,7 +56,7 @@ public final class MtfbBlocks {
 				.sound(SoundType.WOOL)
 				.mapColor(MapColor.COLOR_LIGHT_GRAY)
 				.noOcclusion()
-				.pushReaction(PushReaction.DESTROY)
+				.pushReaction(PushReaction.POPPED)
 		))
 	);
 

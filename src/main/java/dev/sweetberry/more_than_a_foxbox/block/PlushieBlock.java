@@ -40,7 +40,6 @@ import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
 public class PlushieBlock extends PlushieHoldingBlock {
-	public static final MapCodec<PlushieBlock> CODEC = simpleCodec(PlushieBlock::new);
 	public static final EnumProperty<PlushieVariant.Pose> POSE = EnumProperty.create("pose", PlushieVariant.Pose.class);
 	private static final VoxelShape SHAPE = Block.column(10.0f, 0.0f, 8.0f);
 
@@ -87,11 +86,6 @@ public class PlushieBlock extends PlushieHoldingBlock {
 		CollisionContext context
 	) {
 		return SHAPE;
-	}
-
-	@Override
-	protected @NotNull MapCodec<? extends BaseEntityBlock> codec() {
-		return CODEC;
 	}
 
 	@Override

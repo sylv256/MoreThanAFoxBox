@@ -44,7 +44,6 @@ import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
 public class SewingTableBlock extends Block implements SimpleWaterloggedBlock {
-	public static final MapCodec<SewingTableBlock> CODEC = simpleCodec(SewingTableBlock::new);
 	private static final Component CONTAINER_TITLE = Component.translatable("container.more_than_a_foxbox.sewing_table");
 	public static final EnumProperty<Direction> FACING = HorizontalDirectionalBlock.FACING;
 	public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
@@ -78,11 +77,6 @@ public class SewingTableBlock extends Block implements SimpleWaterloggedBlock {
 
 	public SewingTableBlock(Properties properties) {
 		super(properties);
-	}
-
-	@Override
-	protected @NotNull MapCodec<SewingTableBlock> codec() {
-		return CODEC;
 	}
 
 	@Override
